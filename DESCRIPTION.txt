@@ -1,0 +1,1 @@
+Phrase Master Pro is a polished PyQt6 desktop app for learning English phrases with flashcards, spaced repetition, searchable queues, and single-file Windows packaging.

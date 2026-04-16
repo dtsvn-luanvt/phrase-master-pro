@@ -1,0 +1,3 @@
+@echo off
+echo Starting Phrase Master Pro...
+python -m src.main

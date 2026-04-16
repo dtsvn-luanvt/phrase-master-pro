@@ -1,0 +1,359 @@
+QWidget {
+    color: #243b53;
+    font-family: "Segoe UI Variable Text", "Aptos", "Segoe UI";
+    font-size: 14px;
+}
+
+QMainWindow,
+#shell {
+    background-color: #f3eee6;
+}
+
+#sidebar {
+    background-color: #10253d;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 28px;
+}
+
+#appTitle {
+    color: #f8fbfd;
+    font-family: "Bahnschrift SemiBold", "Segoe UI Variable Display", "Segoe UI";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+#appSubtitle {
+    color: rgba(248, 251, 253, 0.72);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+#sidebarSectionLabel {
+    color: rgba(248, 251, 253, 0.7);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#queueLabel,
+#sidebarTip {
+    color: rgba(248, 251, 253, 0.72);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLineEdit#searchInput,
+QComboBox#filterCombo {
+    background-color: #f8fbfd;
+    color: #10253d;
+    border: 1px solid #d7e4ea;
+    border-radius: 14px;
+    padding: 12px 14px;
+    selection-background-color: #0f6d7a;
+    selection-color: #ffffff;
+}
+
+QLineEdit#searchInput:focus,
+QComboBox#filterCombo:focus,
+QComboBox#filterCombo:hover {
+    border: 1px solid #0f6d7a;
+}
+
+QComboBox#filterCombo::drop-down {
+    border: none;
+    width: 28px;
+}
+
+QComboBox#filterCombo QAbstractItemView {
+    background-color: #ffffff;
+    color: #243b53;
+    border: 1px solid #d7e4ea;
+    border-radius: 12px;
+    padding: 6px;
+    selection-background-color: #0f6d7a;
+    selection-color: #ffffff;
+    outline: none;
+}
+
+#phraseList {
+    background-color: #f8fbfd;
+    border: 1px solid #d7e4ea;
+    border-radius: 18px;
+    padding: 10px;
+    outline: none;
+}
+
+#phraseList::item {
+    border-radius: 12px;
+    color: #243b53;
+    margin: 4px 0;
+    padding: 12px 14px;
+}
+
+#phraseList::item:hover {
+    background-color: #e8f1f3;
+}
+
+#phraseList::item:selected {
+    background-color: #0f6d7a;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+#contentArea {
+    background: transparent;
+}
+
+#pageEyebrow {
+    color: #bc6c25;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+#pageTitle {
+    color: #10253d;
+    font-family: "Bahnschrift SemiBold", "Segoe UI Variable Display", "Segoe UI";
+    font-size: 34px;
+    font-weight: 700;
+}
+
+#pageSubtitle {
+    color: #52606d;
+    font-size: 14px;
+}
+
+#metricCard {
+    background-color: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(16, 37, 61, 0.08);
+    border-radius: 22px;
+}
+
+#metricCard[accent="teal"] {
+    border-top: 4px solid #0f6d7a;
+}
+
+#metricCard[accent="navy"] {
+    border-top: 4px solid #243b53;
+}
+
+#metricCard[accent="amber"] {
+    border-top: 4px solid #bc6c25;
+}
+
+#metricCard[accent="green"] {
+    border-top: 4px solid #1f7a5b;
+}
+
+#metricTitle {
+    color: #7b8794;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#metricValue {
+    color: #10253d;
+    font-family: "Bahnschrift SemiBold", "Segoe UI Variable Display", "Segoe UI";
+    font-size: 30px;
+    font-weight: 700;
+}
+
+#metricCaption {
+    color: #52606d;
+    font-size: 12px;
+}
+
+#progressPanel {
+    background-color: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(16, 37, 61, 0.08);
+    border-radius: 22px;
+}
+
+#panelTitle {
+    color: #10253d;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#progressLabel {
+    color: #52606d;
+    font-size: 13px;
+}
+
+#progressValueLabel {
+    color: #10253d;
+    font-family: "Bahnschrift SemiBold", "Segoe UI Variable Display", "Segoe UI";
+    font-size: 24px;
+    font-weight: 700;
+}
+
+QProgressBar {
+    background-color: #dde7ea;
+    border: none;
+    border-radius: 6px;
+    height: 12px;
+}
+
+QProgressBar::chunk {
+    background: qlineargradient(
+        x1: 0,
+        y1: 0,
+        x2: 1,
+        y2: 0,
+        stop: 0 #0f6d7a,
+        stop: 1 #3aa7b2
+    );
+    border-radius: 6px;
+}
+
+#cardFrame {
+    background-color: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(16, 37, 61, 0.08);
+    border-radius: 30px;
+}
+
+#eyebrowLabel {
+    color: #bc6c25;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#statusBadge,
+#scheduleBadge {
+    border-radius: 14px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 8px 12px;
+}
+
+#statusBadge {
+    background-color: #e6f2f4;
+    color: #0f6d7a;
+}
+
+#scheduleBadge {
+    background-color: #fff1df;
+    color: #ad5f1f;
+}
+
+#phraseLabel {
+    color: #10253d;
+    font-family: "Bahnschrift SemiBold", "Segoe UI Variable Display", "Segoe UI";
+    font-size: 42px;
+    font-weight: 700;
+}
+
+#cardMeta {
+    color: #52606d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#meaningScroll {
+    background: transparent;
+}
+
+#meaningContainer {
+    background: transparent;
+}
+
+#sectionCard {
+    background-color: #f9fbfb;
+    border: 1px solid #e1eaed;
+    border-radius: 18px;
+}
+
+#sectionTitle {
+    color: #0f6d7a;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#sectionBody {
+    color: #243b53;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+QPushButton {
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 18px;
+}
+
+#primaryAction {
+    background-color: #10253d;
+    border: 1px solid #10253d;
+    color: #ffffff;
+}
+
+#primaryAction:hover {
+    background-color: #183654;
+}
+
+#positiveAction {
+    background-color: #dff3ea;
+    border: 1px solid #b7dccb;
+    color: #116149;
+}
+
+#positiveAction:hover {
+    background-color: #cfe9dd;
+}
+
+#warningAction {
+    background-color: #fff1df;
+    border: 1px solid #f0d2ae;
+    color: #ad5f1f;
+}
+
+#warningAction:hover {
+    background-color: #fde7cb;
+}
+
+#navButton {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(16, 37, 61, 0.08);
+    color: #243b53;
+    min-width: 132px;
+}
+
+#navButton:hover {
+    background-color: #ffffff;
+    border: 1px solid rgba(16, 37, 61, 0.16);
+}
+
+#statusFooter {
+    color: #52606d;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#keyHint {
+    color: #7b8794;
+    font-size: 12px;
+}
+
+QScrollBar:vertical {
+    background: transparent;
+    border: none;
+    margin: 4px 0;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #c4d3d8;
+    border-radius: 5px;
+    min-height: 28px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #98b0b7;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical,
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+    border: none;
+}

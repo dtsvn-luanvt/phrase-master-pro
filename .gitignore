@@ -1,0 +1,24 @@
+# Python cache and virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec.tmp
+
+# Local editor files
+.idea/
+.vscode/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime state
+progress.json
+src/icon.ico
